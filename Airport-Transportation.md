@@ -2,7 +2,7 @@ Washington, DC can be reached from Dulles airport in a variety of ways. It can f
 
 For instance, your priority might be cost above other things and therefore you might tend to prefer some methods such as shuttle and bus. This might come with some disadvantages such as requiring sharing of rides and inconveniences about stops. If your priority is not cost but speed, you might tend to prefer a taxi travel although that will be more costly. 
 
-However, there are many ways of reaching Washington DC including Dulles airport taxi just as is the case with BWI airport transportation and . Below are some of these options. 
+However, there are many ways of reaching Washington DC including Dulles airport taxi just as is the case with BWI airport transportation and <a href="https://www.airportexpresstransportations.com/baltimore-md-car-service.php">airport shuttle in Baltimore MD</a>. Below are some of these options. 
 
 1. DC metro bus to and from Dulles: On the 5A, you are able to get Metro bus that charges around $7 for Smart Trip card users and guests who pay with cash. Seniors pay only $3.50 as is with people with disability. 
 
